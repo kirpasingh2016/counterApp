@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(212, 123, 183);
+        }
+        .box{
+            padding: 20px 30px;
+            text-align: center;
+            align-items: center;
+            border-radius: 10px;
+            background-color: white;
+            margin: auto;
+            width: 200px;
+            margin-top: 30px;
+        }
+        p{
+            font-size: 47px;
+        }
+        .btn{
+            padding: 10px 10px;
+            background-color: rgb(77, 18, 119);
+            color: white;
+            border-radius: 10px;
+        }
+        .reset{
+           padding: 10px 10px;
+            background-color: rgb(149, 14, 91);
+            color: white;
+            border-radius: 10px; 
+        }
+        .btn:hover{
+background-color: rgb(173, 44, 44);
+        }
+        .reset:hover{
+background-color: rgb(188, 72, 153);
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <p id="count">0</p>
+    <button onclick="add()" class="btn">+</button>
+    <button onclick="reset()" class="reset">Reset</button>
+    <button onclick="subtract()" class="btn">-</button>
+</div>
+
+<script>
+let count =0
+let output = document.getElementById('count')
+
+function add(){
+count = count + 1 
+output.innerHTML = count
+}
+
+function subtract(){
+    if (count>= -49) {
+         count= count - 1
+    output.innerHTML = count
+    } else {
+        alert(" number cannot be below -50")
+        
+    }
+   
+}
+
+function reset(){
+    count = 0
+    output.innerHTML = count
+}
+</script>
+
+
+</body>
+</html>
